@@ -71,7 +71,7 @@
           <DesktopFormFactor>
             <FunctionFile resid="Commands.Url" />
 
-            <!-- 作成画面のリボンに「送信前確認」ボタンを追加し、詳細確認ペインを開けるようにする。
+            <!-- 作成画面のリボンに「誤送信防止チェック」ボタンを追加し、詳細確認ペインを開けるようにする。
                  Smart Alerts ダイアログの「詳細を表示」ボタン (commandId) からも同じペインを開く -->
             <ExtensionPoint xsi:type="MessageComposeCommandSurface">
               <OfficeTab id="TabDefault">
