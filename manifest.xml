@@ -11,11 +11,11 @@
   <Version>1.0.0.0</Version>
   <ProviderName>CLAIR</ProviderName>
   <DefaultLocale>ja-JP</DefaultLocale>
-  <DisplayName DefaultValue="送信前確認" />
-  <Description DefaultValue="外部宛先を含むメールの送信前に、宛先・外部宛先数・添付ファイルの確認ダイアログを表示します。" />
-  <IconUrl DefaultValue="https://clairshare3-cpu.github.io/sendchecker_forOWA/assets/icon-64.png" />
-  <HighResolutionIconUrl DefaultValue="https://clairshare3-cpu.github.io/sendchecker_forOWA/assets/icon-128.png" />
-  <SupportUrl DefaultValue="https://www.jsdnet.co.jp/" />
+  <DisplayName DefaultValue="誤送信防止チェック" />
+  <Description DefaultValue="◎外部の宛先を含むメールの送信前に、宛先・外部宛先数・添付ファイルの確認ダイアログを表示します。" />
+  <IconUrl DefaultValue="https://clairshare3-cpu.github.io/sendchecker_forOWA/assets/CLAIR-icon-64.png" />
+  <HighResolutionIconUrl DefaultValue="https://clairshare3-cpu.github.io/sendchecker_forOWA/assets/CLAIR-icon-128.png" />
+  <SupportUrl DefaultValue="https://github.com/clairshare3-cpu/sendchecker_forOWA" />
 
   <AppDomains>
     <AppDomain>https://clairshare3-cpu.github.io/sendchecker_forOWA</AppDomain>
