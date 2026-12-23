@@ -8,7 +8,7 @@
 
   <!-- 配布単位の一意な ID。別環境に流用する場合は必ず新しい GUID に変更すること -->
   <Id>f6907cd8-7ec8-41d1-87c7-f2bef6b80799</Id>
-  <Version>1.0.0.0</Version>
+  <Version>1.0.1.0</Version>
   <ProviderName>CLAIR</ProviderName>
   <DefaultLocale>ja-JP</DefaultLocale>
   <DisplayName DefaultValue="誤送信防止チェック" />
